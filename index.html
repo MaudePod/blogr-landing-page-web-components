@@ -638,6 +638,92 @@
         </style>
       </template>
     </blogr-intro-component>
+    <blogr-design-component>
+      <template shadowrootmode="open">
+        <h2>
+          Designed for the future
+        </h2>
+        <div class="left">
+          <h3>
+            Introducing an extensible editor
+          </h3>
+          <p>
+            Blogr features an exceedingly intuitive interface which lets you focus on one thing: creating content.
+            The editor supports management of multiple blogs and allows easy manipulation of embeds such as images,
+            videos, and Markdown. Extensibility with plugins and themes provide easy ways to add functionality or
+            change the looks of a blog.
+
+          </p>
+          <h3>
+            Robust content management
+          </h3>
+          <p>
+            Flexible content management enables users to easily move through posts. Increase the usability of your blog
+            by adding customized categories, sections, format, or flow. With this functionality, you’re in full control.
+          </p>
+        </div>
+        <div class="image-container">
+          <picture>
+            <source media="(max-width: 999px)" srcset="./images/illustration-editor-mobile.svg">
+            <source media="(min-width: 1000px)" srcset="./images/illustration-editor-desktop.svg">
+            <img src="./images/illustration-editor-mobile.svg" alt="graph plot">
+          </picture>
+        </div>
+        <style>
+          :host {
+            display: grid;
+            place-items: center;
+            grid-template-columns: 1fr 1fr;
+            background-color: var(--white);
+          }
+
+          h2 {
+            font-family: 'Overpass', sans-serif;
+            grid-column: 1/-1;
+            font-size: 2.5em;
+          }
+
+          div[class="left"] {
+            display: grid;
+            box-sizing: border-box;
+            padding: 5cqw 10cqw;
+            align-self: baseline;
+          }
+
+          p {
+            color: var(--gray-600);
+          }
+
+          div[class="image-container"],
+          img {
+            max-width: 100%;
+            max-height: 100%;
+          }
+
+          @container (inline-size < 1000px) {
+            :host {
+              grid-template-columns: 1fr;
+              grid-template-rows: 1fr 1fr;
+              background-color: var(--white);
+              text-align: center;
+              width: 100%;
+            }
+
+            h2 {
+              font-size: 1.8em;
+            }
+
+            div[class="image-container"] {
+              order: 1;
+            }
+
+            div[class="left"] {
+              order: 2;
+            }
+          }
+        </style>
+      </template>
+    </blogr-design-component>
   </main>
 
   State of the Art Infrastructure
