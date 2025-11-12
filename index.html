@@ -724,6 +724,99 @@
         </style>
       </template>
     </blogr-design-component>
+    <blogr-infrastructure-component>
+      <template shadowrootmode="open">
+        <div class="image-container">
+          <img src="./images/illustration-phones.svg" alt="Mobile Phones">
+        </div>
+        <div class="right">
+          <h2>
+            State of the Art Infrastructure
+          </h2>
+          <p>
+            With reliability and speed in mind, worldwide data centers provide the backbone for ultra-fast connectivity.
+            This ensures your site will load instantly, no matter where your readers are, keeping your site competitive.
+          </p>
+        </div>
+        <div class="mobile-gradient-background"></div>
+        <style>
+          :host {
+            display: grid;
+            place-items: center;
+            grid-template-columns: 1fr 1fr;
+            background: url(./images/bg-pattern-circles.svg), var(--background-gradient-2);
+            border-bottom-left-radius: 160px;
+            border-top-right-radius: 160px;
+            background-repeat: no-repeat;
+            background-position-x: left;
+            background-position-y: bottom;
+          }
+
+          h2 {
+            font-family: 'Overpass', sans-serif;
+            color: var(--white);
+          }
+
+          p {
+            color: var(--white);
+          }
+
+          div[class="mobile-gradient-background"] {
+            display: none;
+          }
+
+          @container(inline-size < 1000px) {
+            :host {
+              grid-template-columns: 1fr;
+              text-align: center;
+              position: relative;
+              background: unset;
+              z-index: 2;
+              background-position: center;
+              background-position-y: top;
+              background-size: contain;
+            }
+
+            div[class="mobile-gradient-background"] {
+              display: grid;
+              background: url(./images/bg-pattern-circles.svg), var(--background-gradient-2);
+              height: 90%;
+              width: 100%;
+              border-bottom-left-radius: 160px;
+              border-top-right-radius: 280px;
+              position: absolute;
+              background-size: contain;
+              background-position: top;
+              background-repeat: no-repeat;
+              z-index: 1;
+              background-clip: content-box;
+              padding-top: 150px;
+            }
+
+            h2 {
+              font-size: 1.6em;
+            }
+
+            div[class="image-container"] {
+              order: 1;
+              z-index: 2;
+            }
+
+            img {
+              width: 100%;
+            }
+
+            div[class='right'] {
+              order: 2;
+              z-index: 3;
+              box-sizing: content-box;
+              padding: 50px;
+            }
+          }
+        </style>
+      </template>
+    </blogr-infrastructure-component>
+
   </main>
 
   State of the Art Infrastructure
