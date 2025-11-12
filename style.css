@@ -1,0 +1,54 @@
+:root {
+    /* Primary */
+
+    --red-500: hsl(356, 100%, 66%);
+    --red-400: hsl(355, 100%, 74%);
+    --blue-900: hsl(208, 49%, 24%);
+
+    /* Neutral */
+
+    --white: hsl(0, 100%, 100%);
+    --gray-600: hsl(207, 13%, 34%);
+    --gray-900: hsl(240, 10%, 16%);
+
+    /* Gradient */
+
+    --background-gradient-1: linear-gradient(to right, hsl(13, 100%, 72%), hsl(353, 100%, 62%));
+    --background-gradient-2: linear-gradient(to right, hsl(237, 17%, 21%), hsl(237, 23%, 31%));
+}
+
+@font-face {
+    font-family: 'Overpass', sans-serif;
+    src: url(./fonts/Overpass/Overpass-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: 'Ubuntu', sans-serif;
+    src: url(./fonts/Ubuntu/Ubuntu-Regular.ttf);
+}
+
+body {
+    display: grid;
+    max-width: 100svw;
+    min-height: 100svh;
+    container: body / inline-size;
+    margin: 0;
+    background: whitesmoke;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+main {
+    display: grid;
+    width: 100cqw;
+    min-height: 100cqh;
+    container: main / inline-size;
+    max-width: 1440px;
+    place-self: center;
+    background-color: white;
+}
+
+@container(inline-size < 1000px) {
+    main {
+        overflow-x: clip;
+    }
+}
